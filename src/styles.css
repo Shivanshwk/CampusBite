@@ -220,7 +220,7 @@ a { color: inherit; }
 .order-card { padding: 20px; border: 1px solid #e6e2d8; background: #fffefa; }
 .order-card-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
 .order-card-top .eyebrow { font-size: 8px; }
-.order-card-top h3 { margin: 6px 0 0; font-family: var(--serif); font-size: 18px; letter-spacing: .3px; }
+.order-card-top h3 { margin: 6px 0 0; font-family: var(--serif); font-size: 18px; letter-spacing: .3px; font-variant-numeric: lining-nums; }
 .order-status { display: inline-flex; align-items: center; padding: 6px 9px; background: #f4eddf; color: #806b43; font-size: 9px; }
 .status-preparing { color: #6e5c27; background: #f5edcb; }
 .status-ready { color: #416047; background: #e5f0e2; }
@@ -341,7 +341,7 @@ a { color: inherit; }
 .pickup-token { margin: 22px 0 10px; padding: 15px; border: 1px dashed #b6b19f; background: #fffefa; }
 .pickup-token span, .pickup-token b { display: block; }
 .pickup-token span { color: #77786e; font-size: 8px; letter-spacing: 1.2px; }
-.pickup-token b { margin-top: 8px; color: #395a40; font-family: var(--serif); font-size: 27px; letter-spacing: 2px; }
+.pickup-token b { margin-top: 8px; color: #395a40; font-family: var(--serif); font-variant-numeric: lining-nums; font-size: 27px; letter-spacing: 2px; }
 .success-receipt { display: flex; justify-content: space-between; padding: 11px 0; border-top: 1px solid #e8e3d8; border-bottom: 1px solid #e8e3d8; color: #6e7068; font-size: 10px; }
 .success-receipt b { color: var(--ink); }
 .success-modal .transaction-ref { color: #967145; font-size: 9px; }
