@@ -1,3 +1,5 @@
+# Live Link - https://campusbite-1-uohn.onrender.com
+
 # CampusBite
 
 CampusBite is a React + Express campus-cafe ordering demo with MongoDB persistence. It includes student accounts and order history, cafe-owner accounts restricted to one assigned cafe, dietary menu filters, a basket, pickup tokens, a live lunch queue, and cafe-scoped raw-material inventory.
